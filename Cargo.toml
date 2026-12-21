@@ -36,10 +36,6 @@ mcp794xx = "0.4.0"
 tsc2046 = "0.1.0"
 usb-device = "0.2.9"
 
-# eh-1.0 I2C impl pending upstream
-[patch."https://github.com/stm32-rs/stm32f0xx-hal.git"]
-stm32f0xx-hal = { git = "https://github.com/jakobjung10/stm32f0xx-hal.git", branch = "i2c-eh1" }
-
 [dev-dependencies]
 # interrupt handlers in the examples
 stm32f0xx-hal = { git = "https://github.com/stm32-rs/stm32f0xx-hal.git", features = ["rt"] }

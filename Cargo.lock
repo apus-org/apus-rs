@@ -570,7 +570,7 @@ dependencies = [
 [[package]]
 name = "stm32f0xx-hal"
 version = "0.18.0"
-source = "git+https://github.com/jakobjung10/stm32f0xx-hal.git?branch=i2c-eh1#cef7749d4bd0e45a40b4e935d76a388335ef40cc"
+source = "git+https://github.com/stm32-rs/stm32f0xx-hal.git#e5fe980419333fd6bdabc1845dceae99746a583d"
 dependencies = [
  "bare-metal 1.0.0",
  "bxcan",

@@ -10,10 +10,6 @@ defmt = "1.0"
 defmt-rtt = "1.0"
 panic-probe = { version = "1.0", features = ["print-defmt"] }
 
-# eh-1.0 I2C impl pending upstream
-[patch."https://github.com/stm32-rs/stm32f0xx-hal.git"]
-stm32f0xx-hal = { git = "https://github.com/jakobjung10/stm32f0xx-hal.git", branch = "i2c-eh1" }
-
 [profile.dev]
 opt-level = 1
 
