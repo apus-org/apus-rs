@@ -3,6 +3,9 @@
 How to set up a machine to build, flash, and debug apus-rs on the APUS board
 (STM32F072VBT6, Arm Cortex-M0, target `thumbv6m-none-eabi`).
 
+Alternatively, the repo can be opened in its [devcontainer](../.devcontainer), with all necessary
+tooling preconfigured. Accessing the probe from the devcontainer still needs USB passthrough.
+
 ## 1. Rust toolchain
 
 [Install Rust](https://rust-lang.org/tools/install/), then add the bare-metal target:
